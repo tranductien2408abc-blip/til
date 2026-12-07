@@ -1,7 +1,7 @@
 # TIL — Today I Learned
 
 <!-- TIL:BADGE:START -->
-![TIL Count](https://img.shields.io/badge/TILs-3-brightgreen?style=flat-square)
+![TIL Count](https://img.shields.io/badge/TILs-4-brightgreen?style=flat-square)
 <!-- TIL:BADGE:END -->
 ![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 ![Auto Update](https://img.shields.io/badge/README-Auto--Updated-orange?style=flat-square)
@@ -45,9 +45,13 @@ python scripts/update_readme.py
 ## Categories & Notes / Danh mục & Ghi chú
 
 <!-- TIL:START -->
-_Total: **3** notes across **3** categories / Tổng cộng: **3** ghi chú trong **3** chủ đề._
+_Total: **4** notes across **4** categories / Tổng cộng: **4** ghi chú trong **4** chủ đề._
 
-**Jump to / Danh mục:** [Git (#1)](#git) · [Kubernetes (#1)](#kubernetes) · [Linux (#1)](#linux)
+**Jump to / Danh mục:** [Docker (#1)](#docker) · [Git (#1)](#git) · [Kubernetes (#1)](#kubernetes) · [Linux (#1)](#linux)
+
+### Docker
+
+- [Clean Up Unused Docker Resources / Dọn rác Docker](./docker/clean-up-unused-docker-resources-don-rac-docker.md) — `2026-12-07`
 
 ### Git
 
